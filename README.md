@@ -1,3 +1,19 @@
+# 3arthh4ck Plugins — Repository Archive
+
+Historical archive preserving `3arthh4ck-Plugins` from the original `3arthh4ckDevelopment` upstream repository across its supported Minecraft version branches.
+
+> **Note:** The default `main` branch contains a clean single-commit snapshot of the **`1.13+`** branch (the upstream default). Both version branches are preserved with their full, unaltered commit histories in the branches listed below.
+
+---
+
+## Repository Branches
+
+* **Minecraft 1.13+ — [`1.13+`](../../tree/1.13+)** · *Upstream Default (`3arthh4ckDevelopment` — Current `main`)*
+  │ Plugin codebase targeting Minecraft 1.13 and newer versions, mirrored as the clean snapshot on `main`.
+  │
+* **Minecraft 1.12.2 — [`1.12.2`](../../tree/1.12.2)** · *Legacy Branch (`3arthh4ckDevelopment`)*
+  Plugin codebase targeting Minecraft 1.12.2 with its full commit history.
+
 # Earthhack Plugins (1.13+)
 [![](https://discordapp.com/api/guilds/1065633124366688298/widget.png?style=shield)](https://discord.gg/ByCCxHcX8U)
 
